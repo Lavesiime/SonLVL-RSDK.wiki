@@ -36,4 +36,19 @@ In order to mark an object as Debug:
 - In an XML def, add `Debug=“true”`
 - In a C# def, add `public override bool Debug { get { return true; } }`
 
+# Basic INI Object Definitions
 
+_Basic INI Object Definitions_ are best suited for objects that only display one sprite and have nothing else to them at all.
+
+```ini
+[Script/Path.txt]
+sheet=[path to spritesheet gif]
+frame=[SpriteFrame numbers)
+
+; additional optional tags, see above
+; if not included, will default to false
+hidden=false
+debug=false
+```
+
+Additionally, instead of specifying a spritesheet and SpriteFrame numbers for the object to use, you can also provide an animation file, relative to `Data/Animations/` for the object to use, instead.
