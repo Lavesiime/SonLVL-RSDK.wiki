@@ -52,3 +52,11 @@ debug=false
 ```
 
 Additionally, instead of specifying a spritesheet and SpriteFrame numbers for the object to use, you can also provide an animation file, relative to `Data/Animations/` for the object to use, instead.
+
+# XML Object Definitions
+
+
+
+# C# Object Definitions
+
+In cases where XML does not satisfy an object's needs, C# code can instead be used to create object definitions.
