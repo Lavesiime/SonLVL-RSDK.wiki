@@ -40,18 +40,41 @@ In order to mark an object as Debug:
 
 _Basic INI Object Definitions_ are best suited for objects that only display one sprite and have nothing else to them at all.
 
+First off, you need to assign a sprite to the object. You can either specify a spritesheet and a SpriteFrame (akin to normal game scripts), or you can specify a `.ani` file to load instead. For a spritesheet, the format is as follows:
+
 ```ini
-[Script/Path.txt]
 sheet=[path to spritesheet gif]
 frame=[SpriteFrame numbers)
+```
 
+For example, if a Ring's script is as follows:
+```php
+LoadSpriteSheet("Global/Items.gif")
+SpriteFrame(-8, -8, 16, 16, 1, 1)
+```
+
+Then the object definition frame data for it would look like:
+```
+sheet=Global/Items.gif
+frame=-8, -8, 16, 16, 1, 1
+```
+
+Alternatively, you can also load a sprite from an animation file, instead. The format for doing so is simply:
+```ini
+anim=[animation file]:[animation number]:[frame number]
+```
+
+For example, `anim=Sonic.ani:10:2` would load the 3rd frame (or ID: 2) from the 11th animation (or ID: 10) in `Data/Animations/Sonic.ani`.
+
+Additionally, there
+
+```ini
+[Script/Path.txt]
 ; additional optional tags, see above
 ; if not included, will default to false
 hidden=false
 debug=false
 ```
-
-Additionally, instead of specifying a spritesheet and SpriteFrame numbers for the object to use, you can also provide an animation file, relative to `Data/Animations/` for the object to use, instead.
 
 # XML Object Definitions
 
