@@ -26,7 +26,7 @@ The debug tag is used to mark objects as debug objects. The sole purpose of this
 
 # Basic INI Object Definitions
 
-_Basic INI Object Definitions_ are best suited for objects that only display one sprite and have nothing else to them at all. If an object has more than one sprite, or any custom properties, then you may want to consider moving to an [XML object definition](XML Object Definitions).
+**Basic INI Object Definitions** are best suited for objects that only display one sprite and have nothing else to them at all. If an object has more than one sprite, or any custom properties, then you may want to consider moving to an [XML object definition](XML Object Definitions).
 
 ## Defining the Sprite
 
@@ -77,8 +77,12 @@ If these lines are not included, they will simply default to `false`.
 
 # XML Object Definitions
 
-
+For cases where basic ini defs can't do enough, such as for objects that display several sprites or have custom properties, **XML Object Definitions** can be used. XML files can be assigned to objects through the `xmlfile` tag in the object definition database ini. For example, assigning the XML file located at "SonLVLObjDefs/Global/Spring.xml" to the script "Scripts/Global/Spring.txt" would look like:
+```ini
+[Global/Spring.txt]
+xmlfile=Global/Spring.xml
+```
 
 # C# Object Definitions
 
-In cases where XML does not satisfy an object's needs, C# code can instead be used to create object definitions.
+In cases where XML does not satisfy an object's needs, such as objects C# code can instead be used to create object definitions.
