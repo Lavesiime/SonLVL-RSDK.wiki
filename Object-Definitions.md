@@ -5,7 +5,7 @@
 
 **Object Definitions** (or "obj defs" for short) are files that tell SonLVL-RSDK how to display objects. They control not only how the object appears, but the various properties that appear in the properties window when selecting an object, as well.
 
-Object definitions are contained within the `SonLVLObjDefs` folder, contained either next to the [project file](../Project-Files), or next to a mod's `mod.ini`. Inside the `SonLVLObjDefs` folder, (ini files, talk more about this)
+Object definitions are contained within the `SonLVLObjDefs` folder, contained either next to the [project file](../Project-Files), or next to a mod's `mod.ini`. Inside the `SonLVLObjDefs` folder are object definition database INI files, where object definitions are mapped to RSDK object scripts.
 
 (Figure out how to format this, whether we wanna talk about tags first or the sprites and properties themselves, as well as how to properly talk about listing objects in the first place)
 
