@@ -35,4 +35,9 @@ RSDKVer=v4
 
 ## IsV5U
 
-If the Data archive being used is from Retro Engine v5U (aka Sonic Origins). Not necessary when using an extracted Data Folder.
+If the Data archive listed in the [DataFile](#DataFile) section is from Retro Engine v5U (aka Sonic Origins). Not necessary when using an extracted Data Folder. For example, if the file came from Sonic Origins, then the ini should contain:
+```ini
+IsV5U=true
+```
+
+Otherwise, if the field is not included or listed as `false`, it will be assumed that the Data file matches the engine version listed in [RSDKVer](#RSDKVer).
