@@ -18,7 +18,7 @@ Before getting into the nitty-gritty of it, there are a few general tags that ar
 
 ## Hidden
 
-The `hidden` tag is used to mark objects that should not appear in the editor’s normal object lists. This tag is typically used for objects that should not be placed into scenes. For example, in Sonic 2, there is no purpose to placing a `Motobug Exhaust` object into the scene, so that object type is hidden by default. This hides it from both the Object Palette as well as the Add Object form, though it can still be spawned in a scene manually through changing an object’s type. 
+The `hidden` tag is used to mark objects that should not appear in the editor’s normal object lists. This tag is typically used for objects that should not be placed into scenes. For example, in Sonic 1, there is no purpose to placing a `Motobug Exhaust` object into the scene, so that object type is hidden by default. This hides it from both the Object Palette as well as the Add Object form, though it can still be spawned in a scene manually through changing an object’s type if needed.
 
 ## Debug
 
