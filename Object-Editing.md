@@ -86,11 +86,10 @@ Along with moving them, objects may also have additional properties on the right
 
 ![image](https://github.com/user-attachments/assets/a7bed243-6450-4d3a-b5b8-a9e45c6ade32)
 
-TODO: talk about buttons and etc, since that's a p important thing to know for RSDK level editing
-
-- _(EntityPos)_ - Read only. The index number of this object in the stage. Ranges from 32 (the first object) to 1056 (the last object).
+- _(EntityPos)_ - Read only. The index/slot number of this object in the stage. Ranges from 32 (the first object) to 1056 (the last object).
   - Corresponds to `Object.EntityNo` (RSDKv3) or `object.entityPos` (RSDKv4) in the object's script.
-  - The `D` and `C` keys can be used to decrease or increase the EntityPos of all selected objects, respectively.
+  - In RSDK, the Entity Pos of objects are often used to "link" objects together, such as a door being in the previous object slot right next to the button that's supposed to open it. See existing stages in your current game for proper examples.
+  - The `D` and `C` keys can be used to decrease or increase the Entity Pos of all selected objects, respectively.
 - _(Name)_ - Read only. The name of the object.
 - _(Script)_ - Read only. The path of the object's script file, relative to the `Data/Scripts/` folder.
 - _Position_ - The position of the object, in pixels. Can be edited for manually entering position values, as opposed to dragging the object around.
@@ -342,10 +341,21 @@ In order to introduce new object types into the zone, whether they be objects fr
   - However, do note that in levels with large amounts of complex objects, undo may take a moment sometimes.. apologies!-
 - When editing stages, pressing the `Play...` button under the `File` menu (or just pressing the `F5` key) will start the game directly to the stage currently opened in SonLVL-RSDK, as opposed to the Title Screen or Save Select menu. Use this frequently to get a feel for how your level plays!
 
-### Keyboard Shortcut Reference List
 
-TODO: finish this, there's a ton more
+<!-- TODO: finish this, there's a ton more
 
+O: Toggle HUD.
+
+CTRL
+-->
+
+<details>
+
+<summary>Keyboard Shortcut Reference List...</summary>
+
+- Basics:
+  - **CTRL+Z**: Undo
+  - **CTRL+Z**: Redo
 - Collision view:
   - **Q**: Disable collision view
   - **W**: View collision for Path A
@@ -379,7 +389,8 @@ TODO: finish this, there's a ton more
     - **D**: Decrease Entity Pos of all selected objects
     - **C**: Increase Entity Pos of all selected objects
 
-O: Toggle HUD.
+</details>
+
 
 ### Related Pages
 
