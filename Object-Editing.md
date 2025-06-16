@@ -346,7 +346,26 @@ In order to introduce new object types into the zone, whether they be objects fr
 
 O: Toggle HUD.
 
-CTRL
+Up, Down, Left, Right: Move the camera by 16 pixels.
+Hold Shift: Move the camera by the size of a chunk (128 pixels).
+Hold Ctrl: Move the camera to the edge of the level.
+
+-: Zoom out.
++: Zoom in.
+
+Ctrl+S: Save
+Ctrl+X: Cut selected objects.
+Ctrl+C: Copy selected objects.
+Ctrl+V: Paste copied objects.
+
+Object Editing:
+Left click: Select an object or ring group. Hold Ctrl to select multiple objects.
+Left click empty area, drag: Select all objects within an area.
+Left click object, drag: Move object(s).
+Double left click: Create a new object.
+Shift + double left click: Add a new group of objects.
+Right click: Bring up a context menu.
+Delete: Delete all selected objects.
 -->
 
 <details>
