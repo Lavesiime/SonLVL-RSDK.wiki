@@ -301,7 +301,7 @@ The _Collision_ menu can be used to preview the collision of the level, for both
 - Yellow: Left/Right/Bottom Solid
 - Red: Top solid (No Grip)
 
-If a tile has no collision, then nothing extra will be drawn on top of it. As previously noted, if the _Plane B_ option is ticked, then the [Collision Alignment buttons](#Collision-Alignment) will align objects with Plane B collision instead of Plane A collision.
+If a tile has no collision, then nothing extra will be drawn on top of it. As previously noted, this can be used to make the [Collision Alignment buttons](#Collision-Alignment) align objects with Plane B collision rather than Plane A collision.
 
 | None | Plane A | Plane B |
 | -------- | ------- | ------- |
@@ -344,28 +344,11 @@ In order to introduce new object types into the zone, whether they be objects fr
 
 <!-- TODO: finish this, there's a ton more
 
-O: Toggle HUD.
-
-Up, Down, Left, Right: Move the camera by 16 pixels.
-Hold Shift: Move the camera by the size of a chunk (128 pixels).
-Hold Ctrl: Move the camera to the edge of the level.
-
--: Zoom out.
-+: Zoom in.
-
-Ctrl+S: Save
-Ctrl+X: Cut selected objects.
-Ctrl+C: Copy selected objects.
-Ctrl+V: Paste copied objects.
-
 Object Editing:
 Left click: Select an object or ring group. Hold Ctrl to select multiple objects.
 Left click empty area, drag: Select all objects within an area.
 Left click object, drag: Move object(s).
-Double left click: Create a new object.
-Shift + double left click: Add a new group of objects.
 Right click: Bring up a context menu.
-Delete: Delete all selected objects.
 -->
 
 <details>
@@ -373,8 +356,18 @@ Delete: Delete all selected objects.
 <summary>Keyboard Shortcut Reference List...</summary>
 
 - Basics:
+  - **CTRL+S**: Save
   - **CTRL+Z**: Undo
   - **CTRL+Z**: Redo
+  - **O**: Toggle HUD
+- Level Navigation:
+  - **Arrow keys**: Move the camera by 16 pixels
+    - **Hold Shift**: Move in steps of 128 pixels
+    - **Hold Ctrl**: Jump to the edge of the level in the pressed direction
+  - **CTRL+F**: Find Objects
+    - **F3**: Find next object
+    - **Shift+F3**: Find previous object
+  - **CTRL+G**: Go To...
 - Collision view:
   - **Q**: Disable collision view
   - **W**: View collision for Path A
@@ -398,8 +391,14 @@ Delete: Delete all selected objects.
     - **7**: Set grid size to 64px
     - **8**: Set grid size to 128px
     - **9**: Set grid size to 256px
+- Zoom:
+  - -: Zoom out.
+  - +: Zoom in.
 - Objects:
+  - **Double click**: Create a new object
+    - **Hold Shift**: Create a new group of objects
   - **T**: Toggle objects above high plane
+  - **Ctrl+V**: Paste objects from clipboard
   - **When objects are selected:**
     - **A**: Decrease Type of all selected objects
     - **Z**: Increase Type of all selected objects
@@ -407,11 +406,14 @@ Delete: Delete all selected objects.
     - **X**: Increase Property Value of all selected objects
     - **D**: Decrease Entity Pos of all selected objects
     - **C**: Increase Entity Pos of all selected objects
+    - **Delete**: Delete selected objects
+    - **Ctrl+X**: Cut selected objects
+    - **Ctrl+C**: Copy selected objects
 
 </details>
 
 
 ### Related Pages
 
-- **Layer Editing** (imaginary link to page) - Learn how to modify the chunk layouts of levels in the Foreground and Background tabs.
-- **Object Definitions** (imaginary link to page) - Learn how to write new object definitions, for adding custom objects to the editor!
+- **Layer Editing** (imaginary link to page) - How to modify the chunk layouts of levels in the Foreground and Background tabs.
+- [**Object Definitions**](../Object-Definitions) - How to write new object definitions, for adding custom objects to the editor.
