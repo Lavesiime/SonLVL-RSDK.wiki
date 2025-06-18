@@ -54,6 +54,8 @@ There are several ways to place objects into a level in SonLVL-RSDK. The easiest
 
 Additionally, there are more advanced options to spawn in objects through right clicking anywhere in the level view. Doing so will bring up the Object Context Menu. From here, the two main buttons of focus are the "Add Object..." and the "Add Group of Objects..." buttons. The former spawns a single object at the position clicked, while the latter button will spawn several, evenly spaced objects. Upon pressing either button, the Add Object form will appear, where you can select which object type to spawn in. Depending on the object selected, a set of presets will be presented on the right as well.
 
+![image](https://github.com/user-attachments/assets/e6c9a247-ca5d-4f04-b01c-6ef34da669f1)
+
 When spawning a group of objects through "Add Group of Objects...", once the object type is selected, then another form will appear, asking for how many objects to spawn and the spacing between them. The "Columns" value will control how sets of objects to spawn in the horizontal direction (or left to right), while the "X Distance" will control how many pixels should be between each of these columns. On the other hand, the "Rows" value will control how many sets of objects to spawn in the vertical direction (or upwards to downwards). After you set the values you want, pressing OK will spawn in the objects.
 
 > [!TIP]
