@@ -340,9 +340,9 @@ In order to introduce new object types into the zone, whether they be objects fr
 ### Extra Tips
 
 - Don't forget that SonLVL-RSDK supports undoing (and redoing) changes, so if you accidentally misplace an object or delete something you didn't want to, don't worry! Just press Edit>Undo (`CTRL`+`Z`), and the level will go right back to how it was before!
-  - However, do note that in levels with large amounts of complex objects, undo may take a moment sometimes.. apologies!-
 - When editing stages, pressing the `Play...` button under the `File` menu (or just pressing the `F5` key) will start the game directly to the stage currently opened in SonLVL-RSDK, as opposed to the Title Screen or Save Select menu. Use this frequently to get a feel for how your level plays!
 
+<!--  - However, do note that in levels with large amounts of complex objects, undo may take a moment sometimes.. apologies!- -->
 
 <!-- TODO: finish this, there's a ton more
 
@@ -355,7 +355,7 @@ Right click: Bring up a context menu.
 
 <details>
 
-<summary>Keyboard Shortcut Reference List...</summary>
+<summary>Keyboard Shortcut Reference List... [Click]</summary>
 
 - Basics:
   - **CTRL+S**: Save
