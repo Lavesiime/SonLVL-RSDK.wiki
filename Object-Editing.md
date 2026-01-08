@@ -22,19 +22,15 @@ The Objects Tab is split into four main sections:
 
 SonLVL-RSDK offers multiple ways to scroll around and explore the level. These methods are all consistent between the Objects, Foreground, and Background tabs:
 
-- **Scrollbars**<br>
-Located underneath and to the right of the level view, there are scrollbars that can be used to move the camera. The bottom scrollbar moves the camera horizontally, while the right scrollbar moves the camera vertically. Each scrollbar's range will automatically change with the current layer size.
+- **Scrollbars** - Located underneath and to the right of the level view, there are scrollbars that can be used to move the camera. The bottom scrollbar moves the camera horizontally, while the right scrollbar moves the camera vertically. Each scrollbar's range will automatically change with the current layer size.
 
-- **Mouse Scroll Wheel**<br>
-By default, the scroll wheel moves the camera horizontally.
+- **Mouse Scroll Wheel** - By default, the scroll wheel moves the camera horizontally.
   - Hold **Shift** to make it move the camera vertically, instead.
   - Hold **Ctrl** to increase scroll speed.
 
-- **Middle Mouse Button**<br>
-Click and hold the middle mouse button (scroll wheel), and then drag the mouse around to pan the camera freely.
+- **Middle Mouse Button** - Click and hold the middle mouse button (scroll wheel), and then drag the mouse around to pan the camera freely.
 
-- **Arrow Keys**<br>
-The arrow keys move the camera in tile-sized (16-pixel) steps, by default.
+- **Arrow Keys** - The arrow keys move the camera in tile-sized (16-pixel) steps, by default.
   - Hold **Shift** to move in larger, chunk-sized (128-pixel) steps.
   - Hold **Ctrl** to jump to the edge of the level in the pressed direction.
 
