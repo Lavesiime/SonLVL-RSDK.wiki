@@ -132,7 +132,7 @@ SonLVL-RSDK supports copying, pasting, and cutting objects across a scene. To co
 ![SonLVL-RSDK_Ynbd4QIbsg](https://github.com/user-attachments/assets/f578d88b-43a2-4965-8008-484932bc0642)
 
 > [!TIP]
-> SonLVL-RSDK supports copy pasting entities different windows, ie you can copy a ring formation from Sonic 2's Hidden Palace Zone into Sonic 1's Marble Zone by having two separate SonLVL-RSDK windows open. However, note that object types may be incorrect and need to be manually fixed, ie in Sonic CD Rings have a type of `8` while in Sonic 2 they have a type of `10`.
+> SonLVL-RSDK supports copy pasting entities between different windows, ie you can copy a ring formation from Sonic 2's Hidden Palace Zone into Sonic 1's Marble Zone by having two separate SonLVL-RSDK windows open. However, note that object types and properties may be incorrect, and would need to be manually fixed. For example, in Sonic CD Rings have a type of `8` while in Sonic 2 they have a type of `10`.
 > <details>
 > <summary>Demonstration...</summary>
 > <br>
